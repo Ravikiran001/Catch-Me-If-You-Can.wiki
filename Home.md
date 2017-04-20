@@ -12,10 +12,10 @@ Left and Right Buttons move the Basket as to catch the item,More than 3 Misses e
 
 **Description**
 
-This is a basic OpenGL implementation of a 2D Game
-It consists of falling objects(Eggs) and a basket to catch the objects
-Implements:
--Collision Detection Algortithm
--Interpolation(Sinusoidal and Gravitational)
--Texture Loading
--Acceleration
+This is a basic OpenGL implementation of a 2D Game  
+It consists of falling objects(Eggs) and a basket to catch the objects  
+Implements:  
+-Collision Detection Algortithm  
+-Interpolation(Sinusoidal and Gravitational)  
+-Texture Loading  
+-Acceleration  
