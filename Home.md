@@ -6,7 +6,7 @@ Ubuntu
 **Instructions:**
 
 ![](https://github.com/Ravikiran001/Catch-Me-If-You-Can/raw/master/Screenshot1.png)
-Press 1 or the new Game Button(using mouse) to start the game
+Press 1 or the New Game Button(using mouse) to start the game
 ![](https://github.com/Ravikiran001/Catch-Me-If-You-Can/raw/master/Screenshot2.png)
 Left and Right Buttons move the Basket as to catch the item,More than 3 Misses ends the game
 
