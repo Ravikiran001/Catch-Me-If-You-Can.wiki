@@ -1,4 +1,4 @@
-                                  **Welcome to the Catch Me If You Can wiki!**
+**Welcome to the Catch Me If You Can wiki!**
 
 **Platform:**
 Ubuntu
