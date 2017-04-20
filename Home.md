@@ -14,7 +14,7 @@ Left and Right Buttons move the Basket as to catch the item,More than 3 Misses e
 
 This is a basic OpenGL implementation of a 2D Game  
 It consists of falling objects(Eggs) and a basket to catch the objects  
-Game is designed considering a retro 8 bit theme
+Game is designed considering a retro 8 bit theme  
 Implements:  
 -Collision Detection Algortithm  
 -Interpolation(Sinusoidal and Gravitational)  
